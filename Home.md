@@ -13,5 +13,7 @@ $ pip install testarium
 
 ## Run
 $ python example.py run
+
 t> New commit: 20141220.162326
+
 t> 20141220.162326 > branch: default > score: 1.06 > time: 0.0
