@@ -8,6 +8,7 @@ $ pip install testarium
 
 ## Quick start
 [project/config/config.json](http://testarium.makseq.com/examples/config/config.json) 
+
 [project/example.py](http://testarium.makseq.com/examples/example.py)
 
 ## Run
