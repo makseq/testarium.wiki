@@ -3,6 +3,9 @@ Testarium is a research tool to perform experiments and store results as in the 
 
 It can be helpful for science researchers and their bosses to monitor the work progress and to optimize parameters.
 
+# Full documentation
+http://testarium.makseq.com
+
 ## Setup
 $ pip install testarium
 
